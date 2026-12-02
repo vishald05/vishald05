@@ -84,7 +84,7 @@
 
 ### 🧠 Projects
 
-#### 🌱 EnviConnect
+#### <h3>🌱 EnviConnect </h3>
 > Community platform for sustainability projects 🌍  
 - Built using Node.js, Express, MongoDB  
 - Real-time participation tracking  
@@ -92,7 +92,7 @@
 
 ---
 
-#### 🎮 WordTrap
+#### <h3 href = "https://whoislyingfrontend.onrender.com" >🎮 WordTrap </h3>
 > Multiplayer social deduction game (yes, like Among Us vibes 👀)  
 - Socket.IO real-time gameplay  
 - Anti-cheat server logic  
@@ -101,7 +101,7 @@
 
 ---
 
-#### 💰 Budget Tracker
+#### <h3 href = "https://budgettracker-pubj.onrender.com" >💰 Budget Tracker </h3>
 > Personal finance tracker (so you stop being broke 😭)  
 - Real-time expense tracking  
 - Charts + analytics  
